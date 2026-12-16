@@ -54,7 +54,24 @@ I design and build responsive digital interfaces, combining front-end developmen
 
 **Web Design & Technical Systems (2002–2015)** — Web design, CMS development, WordPress, Drupal, PHP, MySQL and GNU/Linux environments.
 
-**Credentials:** Registered Journalist (Brazil), DRT Nº 0016639/DF. AI training in progress through Claude Academy (Anthropic) and OpenAI Academy.
+**Credentials:** Registered Journalist (Brazil), DRT Nº 0016639/DF. Completed learning credentials from Anthropic Claude Academy and SpaceXSI · Grok University.
+
+## Certifications & Learning Credentials
+
+Six completed learning credentials, confirmed through official issuer notifications.
+
+| Credential | Issuer | Issued |
+|---|---|---|
+| Claude 101 | Anthropic · Claude Academy | Sep 2026 |
+| Claude Code 101 | Anthropic · Claude Academy | Sep 2026 |
+| Introduction to Claude Cowork | Anthropic · Claude Academy | Oct 2026 |
+| AI Fluency: Framework and Foundations | Anthropic · Claude Academy | Oct 2026 |
+| Claude Platform 101 | Anthropic · Claude Academy | Nov 2026 |
+| Getting Started With Grok Build | SpaceXSI · Grok University | Dec 2026 |
+
+[**Certificates and supporting documents ↗**](https://drive.google.com/drive/folders/1CzAd2TRzlszizv5Tpz7VWMGog4B78gaL?usp=sharing) · [LinkedIn credentials ↗](https://www.linkedin.com/in/daniel-rodrigues-ux/details/certifications/)
+
+*Individual public badge verification URLs have not yet been confirmed. Document access depends on Google Drive folder permissions. These course-completion badges should not be confused with Anthropic partner certifications or xAI-issued credentials.*
 
 ## Education & Languages
 **Audiovisual & Filmmaking — Undergraduate Studies (not completed)**, Universidade Uninabuco Digital · 2021–2023
