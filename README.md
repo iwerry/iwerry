@@ -20,14 +20,20 @@ I design and build responsive digital interfaces, combining front-end developmen
 
 **Based in Brazil · Open to remote work and international relocation.**
 
-## AI Skills & Creative Engineering
-| Project | Description |
+## Open-Source AI Skills & Creative Engineering
+
+Six independently authored tools that connect interface design, agent engineering, film production, career communication and evidence-based journalism.
+
+| Project | What it does |
 |---|---|
-| [DesignerX](https://github.com/iwerry/designerx) | Agent-based UX/UI critique, design systems, accessibility and engineering handoff. |
-| [Daniskills 3.3](https://github.com/iwerry/Daniskills) | Cinematic AI production architecture, continuity, prompting and quality assurance; successor to CineOS. |
-| [code2video — AI Motion Director](https://github.com/iwerry/code2video) | Code-driven motion graphics with Canvas-to-MP4 rendering, audio and QA. |
-| [LinkedIn Profile Optimizer](https://github.com/iwerry/linkedin-skills-pro) | LinkedIn headline, experience and skills optimization. |
-| [skill-master-scene](https://github.com/iwerry/skill-master-scene) | Master Scene screenplay formatting and validation. |
+| [**Creator Skill Universal**](https://github.com/iwerry/creator-skill-universal) | A portable, dependency-free toolkit for creating, auditing, validating and packaging reusable AI agent skills. |
+| [**DesignerX**](https://github.com/iwerry/designerx) | An AI design-director skill for UX critique, visual polish, accessibility, localization and production handoff. |
+| [**code2video · AI Motion Director**](https://github.com/iwerry/code2video) | A local-first, code-driven motion pipeline combining narrative planning, Canvas-to-MP4 rendering, synchronized sound and quality checks. |
+| [**Daniskills 3.3**](https://github.com/iwerry/Daniskills) | A cinematic AI production architecture connecting story, shot specifications, visual continuity, grading and delivery QA. |
+| [**LinkedIn Profile Optimizer**](https://github.com/iwerry/linkedin-skills-pro) | A recruiter-focused profile skill for improving headlines, experience stories and standardized LinkedIn skill choices. |
+| [**Investigative Journalism Skill**](https://github.com/iwerry/jornalism.skill) | A research framework for OSINT, source verification, fact-checking, geolocation, data journalism and journalist safety. |
+
+Explore the source, installation instructions and implementation notes in each repository. These are working engineering projects—not merely prompt collections.
 
 ## Digital Products & Live Sites
 | Project | Live Demo | Focus |
@@ -58,20 +64,25 @@ I design and build responsive digital interfaces, combining front-end developmen
 
 ## Certifications & Learning Credentials
 
-Six completed learning credentials, confirmed through official issuer notifications.
+<div align="center">
+  <a href="https://www.anthropic.com"><img alt="Anthropic" width="65" height="65" src="https://www.google.com/s2/favicons?domain=anthropic.com&sz=128"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://learn.grok.com"><img alt="Grok University" width="65" height="65" src="https://www.google.com/s2/favicons?domain=learn.grok.com&sz=128"></a>
+</div>
 
-| Credential | Issuer | Issued |
-|---|---|---|
-| Claude 101 | Anthropic · Claude Academy | Sep 2026 |
-| Claude Code 101 | Anthropic · Claude Academy | Sep 2026 |
-| Introduction to Claude Cowork | Anthropic · Claude Academy | Oct 2026 |
-| AI Fluency: Framework and Foundations | Anthropic · Claude Academy | Oct 2026 |
-| Claude Platform 101 | Anthropic · Claude Academy | Nov 2026 |
-| Getting Started With Grok Build | SpaceXSI · Grok University | Dec 2026 |
+Six course-completion credentials issued in 2026. Credentials are presented with their named issuer and original completion date.
 
-[**Certificates and supporting documents ↗**](https://drive.google.com/drive/folders/1CzAd2TRzlszizv5Tpz7VWMGog4B78gaL?usp=sharing) · [LinkedIn credentials ↗](https://www.linkedin.com/in/daniel-rodrigues-ux/details/certifications/)
+| Course | Provider | Completed | Credential |
+|---|---|---|---|
+| **Claude 101** | Anthropic · Claude Academy | Sep 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
+| **Claude Code 101** | Anthropic · Claude Academy | Sep 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
+| **Introduction to Claude Cowork** | Anthropic · Claude Academy | Oct 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
+| **AI Fluency: Framework and Foundations** | Anthropic · Claude Academy | Oct 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
+| **Claude Platform 101** | Anthropic · Claude Academy | Nov 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
+| **Getting Started With Grok Build** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/bbd64c4a-d639-44a8-884b-fff019b94d4f) |
 
-*Individual public badge verification URLs have not yet been confirmed. Document access depends on Google Drive folder permissions. These course-completion badges should not be confused with Anthropic partner certifications or xAI-issued credentials.*
+[**LinkedIn — Licenses & Certifications ↗**](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · [Supporting documents ↗](https://drive.google.com/drive/folders/1CzAd2TRzlszizv5Tpz7VWMGog4B78gaL?usp=sharing)
+
+<sub>Only the Grok Build badge has a confirmed individual public verification URL. Other LinkedIn links open the certifications section, not a fabricated direct credential. The five Anthropic entries are Claude Academy course-completion badges.</sub>
 
 ## Education & Languages
 **Audiovisual & Filmmaking — Undergraduate Studies (not completed)**, Universidade Uninabuco Digital · 2021–2023
