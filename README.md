@@ -74,13 +74,14 @@ Explore the source, installation instructions and implementation notes in each r
 | **AI Fluency: Framework and Foundations** | Anthropic · Claude Academy | Oct 2026 | [View original badge ↗](https://academy.claude.com/verify/3b79c65487023ca9734112f39f6fb930) |
 | **Claude Platform 101** | Anthropic · Claude Academy | Nov 2026 | [View original badge ↗](https://academy.claude.com/verify/e6869d92c8a74cede257a9eaf98d9d9f) |
 
-### <img src="https://www.google.com/s2/favicons?domain=learn.grok.com&sz=128" width="24" alt="Grok"> Grok University · SpaceXSI (3)
+### <img src="https://www.google.com/s2/favicons?domain=learn.grok.com&sz=128" width="24" alt="Grok"> Grok University · SpaceXSI (4)
 
 | Course | Provider | Completed | Credential |
 |---|---|---|---|
 | **Getting Started With Grok Build** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/bbd64c4a-d639-44a8-884b-fff019b94d4f) |
 | **Grok Bot for Marketing** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/2a667677-c698-4db0-9fbf-24f3684abd1e) |
 | **Introduction to Grok Bot** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/10b85430-a3d9-4098-ad58-488e503500fa) |
+| **Directing Agents** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/a2a57d63-74b6-4cf0-9d8c-348fd8d960e8) |
 
 ### <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=128" width="24" alt="OpenAI"> OpenAI Academy (0)
 
