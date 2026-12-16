@@ -68,11 +68,11 @@ Explore the source, installation instructions and implementation notes in each r
 
 | Course | Provider | Completed | Credential |
 |---|---|---|---|
-| **Claude 101** | Anthropic · Claude Academy | Sep 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
-| **Claude Code 101** | Anthropic · Claude Academy | Sep 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
-| **Introduction to Claude Cowork** | Anthropic · Claude Academy | Oct 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
-| **AI Fluency: Framework and Foundations** | Anthropic · Claude Academy | Oct 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
-| **Claude Platform 101** | Anthropic · Claude Academy | Nov 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
+| **Claude 101** | Anthropic · Claude Academy | Sep 2026 | [View original badge ↗](https://academy.claude.com/verify/5f929115dfbe4281cb9fb1cb5fc3a90a) |
+| **Claude Code 101** | Anthropic · Claude Academy | Sep 2026 | [View original badge ↗](https://academy.claude.com/verify/5f810464f7ec7112c4b93ef9cb6f4178) |
+| **Introduction to Claude Cowork** | Anthropic · Claude Academy | Oct 2026 | [View original badge ↗](https://academy.claude.com/verify/1a2415d0a6c35afe79d2047f0628457c) |
+| **AI Fluency: Framework and Foundations** | Anthropic · Claude Academy | Oct 2026 | [View original badge ↗](https://academy.claude.com/verify/3b79c65487023ca9734112f39f6fb930) |
+| **Claude Platform 101** | Anthropic · Claude Academy | Nov 2026 | [View original badge ↗](https://academy.claude.com/verify/e6869d92c8a74cede257a9eaf98d9d9f) |
 
 ### <img src="https://www.google.com/s2/favicons?domain=learn.grok.com&sz=128" width="24" alt="Grok"> Grok University · SpaceXSI (3)
 
@@ -81,6 +81,30 @@ Explore the source, installation instructions and implementation notes in each r
 | **Getting Started With Grok Build** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/bbd64c4a-d639-44a8-884b-fff019b94d4f) |
 | **Grok Bot for Marketing** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/2a667677-c698-4db0-9fbf-24f3684abd1e) |
 | **Introduction to Grok Bot** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/10b85430-a3d9-4098-ad58-488e503500fa) |
+
+### <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=128" width="24" alt="OpenAI"> OpenAI Academy (0)
+
+No completed credentials listed yet. [OpenAI Academy](https://academy.openai.com/)
+
+### Journalism · ANAPI & AFP (4)
+
+| Course | Provider | Completed | Credential |
+|---|---|---|---|
+| Anapi - Formação Jornalismo | Anapi.press | Jul 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
+| AFP Fact Check - Identifique pistas em imagens e viaje com mapas on-line | AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · ID zenzbscka9 |
+| AFP Fack Check - Descubra quando e quem publicou uma foto ou vídeo pela primeira vez | AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · ID flyskcjcpz |
+| AFP Fact Check - Buscas em redes sociais em nível avançado | AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
+
+### <img src="https://www.google.com/s2/favicons?domain=f1ndx.com&sz=128" width="24" alt="F1NDX"> OSINT · F1NDX (4)
+
+| Course | Completed | Credential |
+|---|---|---|
+| OSINT Level 1 - Foundations Certification | Aug 2026 | [Verify badge](https://www.f1ndx.com/verify?id=0000002503) |
+| OSINT Level 2 - Investigations Certification | Aug 2026 | [Verify badge](https://www.f1ndx.com/verify?id=0000002517) |
+| OSINT Level 3 - Advanced Techniques Certification | Aug 2026 | [Verify badge](https://www.f1ndx.com/verify?id=0000002518) |
+| Digital Privacy Fundamentals From Exposure to Control | Aug 2026 | [Verify badge](https://www.f1ndx.com/verify?id=0000002525) |
+
+*ANAPI, AFP and F1NDX entries are course-completion records; LinkedIn lists their expiration dates in the same month as issuance.*
 
 [LinkedIn certifications](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · [Interactive portfolio](https://iwerry.github.io/danielrodrigues-cv.in/#certifications)
 
