@@ -69,7 +69,7 @@ Explore the source, installation instructions and implementation notes in each r
   <a href="https://learn.grok.com"><img alt="Grok University" width="65" height="65" src="https://www.google.com/s2/favicons?domain=learn.grok.com&sz=128"></a>
 </div>
 
-Six course-completion credentials issued in 2026. Credentials are presented with their named issuer and original completion date.
+Seven course-completion credentials issued in 2026. Credentials are presented with their named issuer and original completion date.
 
 | Course | Provider | Completed | Credential |
 |---|---|---|---|
@@ -79,10 +79,11 @@ Six course-completion credentials issued in 2026. Credentials are presented with
 | **AI Fluency: Framework and Foundations** | Anthropic · Claude Academy | Oct 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
 | **Claude Platform 101** | Anthropic · Claude Academy | Nov 2026 | [LinkedIn credentials ↗](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
 | **Getting Started With Grok Build** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/bbd64c4a-d639-44a8-884b-fff019b94d4f) |
+| **Grok Bot for Marketing** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/2a667677-c698-4db0-9fbf-24f3684abd1e) |
 
 [**LinkedIn — Licenses & Certifications ↗**](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · [Supporting documents ↗](https://drive.google.com/drive/folders/1CzAd2TRzlszizv5Tpz7VWMGog4B78gaL?usp=sharing)
 
-<sub>Only the Grok Build badge has a confirmed individual public verification URL. Other LinkedIn links open the certifications section, not a fabricated direct credential. The five Anthropic entries are Claude Academy course-completion badges.</sub>
+<sub>Both Grok badges have individual public verification URLs. Other LinkedIn links open the certifications section, not a fabricated direct credential. The five Anthropic entries are Claude Academy course-completion badges.</sub>
 
 ## Education & Languages
 **Audiovisual & Filmmaking — Undergraduate Studies (not completed)**, Universidade Uninabuco Digital · 2021–2023
