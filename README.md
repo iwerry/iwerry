@@ -87,14 +87,14 @@ Explore the source, installation instructions and implementation notes in each r
 
 No completed credentials listed yet. [OpenAI Academy](https://academy.openai.com/)
 
-### Journalism · ANAPI & AFP (4)
+### <img src="https://iwerry.github.io/danielrodrigues-cv.in/afp-logo.svg" width="24" alt="AFP"> Journalism · ANAPI & AFP (4)
 
 | Course | Provider | Completed | Credential |
 |---|---|---|---|
 | Anapi - Formação Jornalismo | Anapi.press | Jul 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
-| AFP Fact Check - Identifique pistas em imagens e viaje com mapas on-line | AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · ID zenzbscka9 |
-| AFP Fack Check - Descubra quando e quem publicou uma foto ou vídeo pela primeira vez | AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · ID flyskcjcpz |
-| AFP Fact Check - Buscas em redes sociais em nível avançado | AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
+| AFP Fact Check - Identifique pistas em imagens e viaje com mapas on-line | <img src="https://iwerry.github.io/danielrodrigues-cv.in/afp-logo.svg" width="20" alt="AFP"> AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · ID zenzbscka9 |
+| AFP Fack Check - Descubra quando e quem publicou uma foto ou vídeo pela primeira vez | <img src="https://iwerry.github.io/danielrodrigues-cv.in/afp-logo.svg" width="20" alt="AFP"> AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · ID flyskcjcpz |
+| AFP Fact Check - Buscas em redes sociais em nível avançado | <img src="https://iwerry.github.io/danielrodrigues-cv.in/afp-logo.svg" width="20" alt="AFP"> AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
 
 ### <img src="https://www.google.com/s2/favicons?domain=f1ndx.com&sz=128" width="24" alt="F1NDX"> OSINT · F1NDX (4)
 
