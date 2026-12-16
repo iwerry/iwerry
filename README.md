@@ -83,9 +83,13 @@ Explore the source, installation instructions and implementation notes in each r
 | **Introduction to Grok Bot** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/10b85430-a3d9-4098-ad58-488e503500fa) |
 | **Directing Agents** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/a2a57d63-74b6-4cf0-9d8c-348fd8d960e8) |
 
-### <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=128" width="24" alt="OpenAI"> OpenAI Academy (0)
+### <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=128" width="24" alt="OpenAI"> OpenAI Academy (1)
 
-No completed credentials listed yet. [OpenAI Academy](https://academy.openai.com/)
+| Course | Provider | Completed | Credential |
+|---|---|---|---|
+| **Agents and Workflows** | OpenAI Academy | Dec 2026 | [**View original badge ↗**](https://oaiacademy.credential.net/2512e748-a277-4c1a-a486-212a37b4569d) |
+
+Valid until June 15, 2027.
 
 ### <img src="https://iwerry.github.io/danielrodrigues-cv.in/afp-logo.svg" width="24" alt="AFP"> Journalism · ANAPI & AFP (4)
 
