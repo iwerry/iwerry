@@ -83,7 +83,7 @@ Explore the source, installation instructions and implementation notes in each r
 | **Introduction to Grok Bot** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/10b85430-a3d9-4098-ad58-488e503500fa) |
 | **Directing Agents** | SpaceXSI · Grok University | Dec 2026 | [**View original badge ↗**](https://www.credential.net/a2a57d63-74b6-4cf0-9d8c-348fd8d960e8) |
 
-### <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=128" width="24" alt="OpenAI"> OpenAI Academy (4)
+### <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=128" width="24" alt="OpenAI"> OpenAI Academy (5)
 
 | Course | Provider | Completed | Credential |
 |---|---|---|---|
@@ -91,8 +91,9 @@ Explore the source, installation instructions and implementation notes in each r
 | **AI Foundations** | OpenAI Academy | Dec 2026 | [**View original badge ↗**](https://oaiacademy.credential.net/ed18ee6c-47ac-49a4-a634-aca709cf1bc0) |
 | **Applied AI Foundations** | OpenAI Academy | Dec 2026 | [**View original badge ↗**](https://oaiacademy.credential.net/d14f1f28-94f0-4b1c-ba8a-e857ad0263f0) |
 | **AI Leadership** | OpenAI Academy | Dec 2026 | [**View original badge ↗**](https://oaiacademy.credential.net/754130a1-8579-47ff-8bee-a7c9c64d0328) |
+| **AI for Educators** | OpenAI Academy | Dec 2026 | [**View original badge ↗**](https://oaiacademy.credential.net/48cd0d33-fe17-4359-8236-d4eca3b687d7) |
 
-Valid until June 15, 2027 (Agents and Workflows) and June 17, 2027 (AI Foundations, Applied AI Foundations and AI Leadership).
+Valid until June 15, 2027 (Agents and Workflows) and June 17, 2027 (AI Foundations, Applied AI Foundations, AI Leadership and AI for Educators).
 
 ### <img src="https://iwerry.github.io/danielrodrigues-cv.in/afp-logo.svg" width="24" alt="AFP"> Journalism · ANAPI & AFP (4)
 
