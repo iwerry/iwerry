@@ -1,24 +1,19 @@
-<div align="center"><img src="https://raw.githubusercontent.com/iwerry/iwerry/main/banner.svg?v=20261031-2315" alt="Daniel Rodrigues — UX/UI Designer and Front-End Developer" width="100%">
+[![Daniel Rodrigues — UX/UI Designer, Front-End Developer and Creative Technologist](./studio-motion.svg)](https://iwerry.github.io/danielrodrigues-cv.in/#top)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-1167e8?style=for-the-badge)](https://iwerry.github.io/danielrodrigues-cv.in/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/daniel-rodrigues-ux/) [![Email](https://img.shields.io/badge/Email-Contact-081629?style=for-the-badge)](mailto:draftcs21@gmail.com)
+**[Portfolio](https://iwerry.github.io/danielrodrigues-cv.in/) · [Draft Creative Studio](https://draftcreative.com.br/) · [LinkedIn](https://www.linkedin.com/in/daniel-rodrigues-ux/) · [Open-source tools](#open-source-ai-skills--creative-engineering)**
 
-# Daniel Rodrigues
-**UX/UI Designer · Front-End Developer · Creative Technologist**
+I take digital products from user flows to working interfaces. My recent work explores how code can animate a brand, explain an interaction or turn a design into a reusable tool.
 
-*Design · Code · Motion · AI*  
-*Digital interfaces designed with intention, built with code, and extended through creative AI.*
-
-### 💬 Let's connect
-
-[![Message or connect on LinkedIn](https://img.shields.io/badge/Let's%20connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-rodrigues-ux/)
-
-*Open to UX/UI Design, Front-End Development and international opportunities.*
-</div>
-
-## About
-I design and build responsive digital interfaces, combining front-end development with visual communication, storytelling and AI-assisted creative workflows. My background spans web development, audiovisual production, motion design and journalism.
+My background spans web development, audiovisual production, motion design and journalism. I’m open to UX/UI and front-end roles as well as creative technology projects.
 
 **Based in Brazil · Open to remote work and international relocation.**
+
+## Featured work
+
+| Project | What I built |
+|---|---|
+| [**Draft Creative Studio ↗**](https://draftcreative.com.br/) | A trilingual site with seven procedural sculptures, particle transitions and interactive lighting. [Source](https://github.com/iwerry/DraftCreativeStudio) |
+| [**Interactive portfolio ↗**](https://iwerry.github.io/danielrodrigues-cv.in/#top) | A responsive Canvas 2D scene with 3D projection, pointer interaction, light and dark modes, and reduced-motion support. [Source](https://github.com/iwerry/danielrodrigues-cv.in) |
 
 ## Open-Source AI Skills & Creative Engineering
 
@@ -51,7 +46,7 @@ Explore the source, installation instructions and implementation notes in each r
 
 **UX/UI:** Responsive Design · Figma · Penpot · Prototyping · UX Research · Design Systems
 
-**Creative Technology:** Generative AI · Motion Design · 3D · Photography · Video · Visual Storytelling
+**Creative coding:** JavaScript · Canvas 2D · Procedural animation · Particle systems · 3D projection\n\n**Creative Technology:** Generative AI · Motion Design · 3D · Photography · Video · Visual Storytelling
 
 **Additional Background:** CMS · WordPress · Drupal · PHP/MySQL · GNU/Linux · Journalism & OSINT
 
@@ -101,7 +96,7 @@ Valid until June 15, 2027 (Agents and Workflows) and June 17, 2027 (AI Foundatio
 |---|---|---|---|
 | Anapi - Formação Jornalismo | Anapi.press | Jul 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
 | AFP Fact Check - Identifique pistas em imagens e viaje com mapas on-line | <img src="https://iwerry.github.io/danielrodrigues-cv.in/afp-logo.svg" width="20" alt="AFP"> AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · ID zenzbscka9 |
-| AFP Fack Check - Descubra quando e quem publicou uma foto ou vídeo pela primeira vez | <img src="https://iwerry.github.io/danielrodrigues-cv.in/afp-logo.svg" width="20" alt="AFP"> AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · ID flyskcjcpz |
+| AFP Fact Check - Descubra quando e quem publicou uma foto ou vídeo pela primeira vez | <img src="https://iwerry.github.io/danielrodrigues-cv.in/afp-logo.svg" width="20" alt="AFP"> AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) · ID flyskcjcpz |
 | AFP Fact Check - Buscas em redes sociais em nível avançado | <img src="https://iwerry.github.io/danielrodrigues-cv.in/afp-logo.svg" width="20" alt="AFP"> AFP · Google News Initiative | Aug 2026 | [LinkedIn](https://www.linkedin.com/in/danielrodrigues-ux/details/certifications/) |
 
 ### <img src="https://www.google.com/s2/favicons?domain=f1ndx.com&sz=128" width="24" alt="F1NDX"> OSINT · F1NDX (4)
