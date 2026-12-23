@@ -1,6 +1,6 @@
 [![Daniel Rodrigues — UX/UI Designer, Front-End Developer and Creative Technologist](./studio-motion.svg)](https://iwerry.github.io/danielrodrigues-cv.in/#top)
 
-**[Portfolio](https://iwerry.github.io/danielrodrigues-cv.in/) · [Draft Creative Studio](https://draftcreative.com.br/) · [LinkedIn](https://www.linkedin.com/in/daniel-rodrigues-ux/) · [Open-source tools](#open-source-ai-skills--creative-engineering)**
+**[Portfolio](https://iwerry.github.io/danielrodrigues-cv.in/) · [Draft Creative Studio](https://draftcreative.com.br/) · [LinkedIn](https://www.linkedin.com/in/daniel-rodrigues-ux/) · [Featured AI skills](#featured-ai-skills)**
 
 I take digital products from user flows to working interfaces. My recent work explores how code can animate a brand, explain an interaction or turn a design into a reusable tool.
 
@@ -8,27 +8,27 @@ My background spans web development, audiovisual production, motion design and j
 
 **Based in Brazil · Open to remote work and international relocation.**
 
+## Featured AI skills
+
+I built these six skills to help teams evaluate AI models, create reusable tools, produce motion and film, communicate experience and verify sources.
+
+| Project | What it does |
+|---|---|
+| [**AI Research Engineer**](https://github.com/iwerry/ai-research-engineer) | Plan reproducible AI experiments, estimate GPU costs, fine-tune models and evaluate whether they’re ready for release. |
+| [**Creator Skill Universal**](https://github.com/iwerry/creator-skill-universal) | A portable, dependency-free toolkit for creating, auditing, validating and packaging reusable AI agent skills. |
+| [**code2video · AI Motion Director**](https://github.com/iwerry/code2video) | A local-first, code-driven motion pipeline combining narrative planning, Canvas-to-MP4 rendering, synchronized sound and quality checks. |
+| [**Daniskills 3.3**](https://github.com/iwerry/Daniskills) | A cinematic AI production architecture connecting story, shot specifications, visual continuity, grading and delivery QA. |
+| [**LinkedIn Profile Optimizer**](https://github.com/iwerry/linkedin-skills-pro) | A recruiter-focused profile skill for improving headlines, experience stories and standardized LinkedIn skill choices. |
+| [**Investigative Journalism Skill**](https://github.com/iwerry/jornalism.skill) | A research framework for OSINT, source verification, fact-checking, geolocation, data journalism and journalist safety. |
+
+Also in my UX toolkit · [DesignerX](https://github.com/iwerry/designerx) for interface reviews, accessibility and design handoff.
+
 ## Featured work
 
 | Project | What I built |
 |---|---|
 | [**Draft Creative Studio ↗**](https://draftcreative.com.br/) | A trilingual site with seven procedural sculptures, particle transitions and interactive lighting. [Source](https://github.com/iwerry/DraftCreativeStudio) |
 | [**Interactive portfolio ↗**](https://iwerry.github.io/danielrodrigues-cv.in/#top) | A responsive Canvas 2D scene with 3D projection, pointer interaction, light and dark modes, and reduced-motion support. [Source](https://github.com/iwerry/danielrodrigues-cv.in) |
-
-## Open-Source AI Skills & Creative Engineering
-
-Six independently authored tools that connect interface design, agent engineering, film production, career communication and evidence-based journalism.
-
-| Project | What it does |
-|---|---|
-| [**Creator Skill Universal**](https://github.com/iwerry/creator-skill-universal) | A portable, dependency-free toolkit for creating, auditing, validating and packaging reusable AI agent skills. |
-| [**DesignerX**](https://github.com/iwerry/designerx) | An AI design-director skill for UX critique, visual polish, accessibility, localization and production handoff. |
-| [**code2video · AI Motion Director**](https://github.com/iwerry/code2video) | A local-first, code-driven motion pipeline combining narrative planning, Canvas-to-MP4 rendering, synchronized sound and quality checks. |
-| [**Daniskills 3.3**](https://github.com/iwerry/Daniskills) | A cinematic AI production architecture connecting story, shot specifications, visual continuity, grading and delivery QA. |
-| [**LinkedIn Profile Optimizer**](https://github.com/iwerry/linkedin-skills-pro) | A recruiter-focused profile skill for improving headlines, experience stories and standardized LinkedIn skill choices. |
-| [**Investigative Journalism Skill**](https://github.com/iwerry/jornalism.skill) | A research framework for OSINT, source verification, fact-checking, geolocation, data journalism and journalist safety. |
-
-Explore the source, installation instructions and implementation notes in each repository. These are working engineering projects—not merely prompt collections.
 
 ## Digital Products & Live Sites
 | Project | Live Demo | Focus |
